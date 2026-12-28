@@ -1,0 +1,146 @@
+<svg width="640" height="440" viewBox="0 0 640 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="640" height="440" fill="#E5E5E5"/>
+<g id="Portfolio - Desktop 1440">
+<rect width="1440" height="4433" transform="translate(-120 -1159)" fill="#FFFBFC"/>
+<g id="Projects">
+<g id="Fall detection with private faces">
+<g id="Fall detection with private faces visual">
+<g clip-path="url(#clip0_0_1)">
+<rect width="640" height="440" rx="12" fill="#22162B"/>
+<g id="Illustration" clip-path="url(#clip1_0_1)">
+<path id="Vector" d="M640 0H0V440H640V0Z" fill="#22162B"/>
+<path id="Vector_2" d="M0 386H640" stroke-width="1.5" stroke-linejoin="round" stroke="#71677C"/>
+<path id="Vector_3" d="M110 172V252" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" stroke="#451F55"/>
+<path id="Vector_4" d="M110 172L86 212L80 254" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" stroke="#451F55"/>
+<path id="Vector_5" d="M110 172L134 212L142 252" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" stroke="#451F55"/>
+<path id="Vector_6" d="M110 252L100 314L96 374" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" stroke="#451F55"/>
+<path id="Vector_7" d="M110 252L122 314L128 374" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" stroke="#451F55"/>
+<path id="Vector_8" d="M318 208L262 268" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" stroke="#71677C"/>
+<path id="Vector_9" d="M318 208L352 246L392 262" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" stroke="#71677C"/>
+<path id="Vector_10" d="M318 208L290 176L306 138" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" stroke="#71677C"/>
+<path id="Vector_11" d="M262 268L240 322L262 374" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" stroke="#71677C"/>
+<path id="Vector_12" d="M262 268L212 290L180 336" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" stroke="#71677C"/>
+<path id="Vector_13" d="M552 350L478 356" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" stroke="#FFFBFC"/>
+<path id="Vector_14" d="M552 350L526 318L494 312" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" stroke="#FFFBFC"/>
+<path id="Vector_15" d="M552 350L572 374L602 376" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" stroke="#FFFBFC"/>
+<path id="Vector_16" d="M478 356L436 330L404 372" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" stroke="#FFFBFC"/>
+<path id="Vector_17" d="M478 356L430 362L390 374" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" stroke="#FFFBFC"/>
+<path id="Vector_18" d="M552 354C554.209 354 556 352.209 556 350C556 347.791 554.209 346 552 346C549.791 346 548 347.791 548 350C548 352.209 549.791 354 552 354Z" fill="#22162B"/>
+<path id="Vector_19" d="M478 360C480.209 360 482 358.209 482 356C482 353.791 480.209 352 478 352C475.791 352 474 353.791 474 356C474 358.209 475.791 360 478 360Z" fill="#22162B"/>
+<path id="Vector_20" d="M526 322C528.209 322 530 320.209 530 318C530 315.791 528.209 314 526 314C523.791 314 522 315.791 522 318C522 320.209 523.791 322 526 322Z" fill="#22162B"/>
+<path id="Vector_21" d="M494 316C496.209 316 498 314.209 498 312C498 309.791 496.209 308 494 308C491.791 308 490 309.791 490 312C490 314.209 491.791 316 494 316Z" fill="#22162B"/>
+<path id="Vector_22" d="M572 378C574.209 378 576 376.209 576 374C576 371.791 574.209 370 572 370C569.791 370 568 371.791 568 374C568 376.209 569.791 378 572 378Z" fill="#22162B"/>
+<path id="Vector_23" d="M602 380C604.209 380 606 378.209 606 376C606 373.791 604.209 372 602 372C599.791 372 598 373.791 598 376C598 378.209 599.791 380 602 380Z" fill="#22162B"/>
+<path id="Vector_24" d="M436 334C438.209 334 440 332.209 440 330C440 327.791 438.209 326 436 326C433.791 326 432 327.791 432 330C432 332.209 433.791 334 436 334Z" fill="#22162B"/>
+<path id="Vector_25" d="M404 376C406.209 376 408 374.209 408 372C408 369.791 406.209 368 404 368C401.791 368 400 369.791 400 372C400 374.209 401.791 376 404 376Z" fill="#22162B"/>
+<path id="Vector_26" d="M430 366C432.209 366 434 364.209 434 362C434 359.791 432.209 358 430 358C427.791 358 426 359.791 426 362C426 364.209 427.791 366 430 366Z" fill="#22162B"/>
+<path id="Vector_27" d="M390 378C392.209 378 394 376.209 394 374C394 371.791 392.209 370 390 370C387.791 370 386 371.791 386 374C386 376.209 387.791 378 390 378Z" fill="#22162B"/>
+<path id="Vector_28" d="M388 284H366V306" stroke-width="2.5" stroke-linejoin="round" stroke="#FFFBFC"/>
+<path id="Vector_29" d="M606 284H628V306" stroke-width="2.5" stroke-linejoin="round" stroke="#FFFBFC"/>
+<path id="Vector_30" d="M388 398H366V376" stroke-width="2.5" stroke-linejoin="round" stroke="#FFFBFC"/>
+<path id="Vector_31" d="M606 398H628V376" stroke-width="2.5" stroke-linejoin="round" stroke="#FFFBFC"/>
+</g>
+<g id="Pixelated face" clip-path="url(#clip2_0_1)">
+<rect id="Pixel" opacity="0.3" x="96.5" y="113.5" width="9" height="9" fill="#451F55"/>
+<rect id="Pixel_2" opacity="0.5" x="105.5" y="113.5" width="9" height="9" fill="#451F55"/>
+<rect id="Pixel_3" opacity="0.75" x="114.5" y="113.5" width="9" height="9" fill="#451F55"/>
+<rect id="Pixel_4" opacity="0.9" x="87.5" y="122.5" width="9" height="9" fill="#451F55"/>
+<rect id="Pixel_5" opacity="0.75" x="96.5" y="122.5" width="9" height="9" fill="#451F55"/>
+<rect id="Pixel_6" opacity="0.5" x="105.5" y="122.5" width="9" height="9" fill="#451F55"/>
+<rect id="Pixel_7" opacity="0.3" x="114.5" y="122.5" width="9" height="9" fill="#451F55"/>
+<rect id="Pixel_8" x="123.5" y="122.5" width="9" height="9" fill="#451F55"/>
+<rect id="Pixel_9" opacity="0.3" x="87.5" y="131.5" width="9" height="9" fill="#451F55"/>
+<rect id="Pixel_10" opacity="0.45" x="96.5" y="131.5" width="9" height="9" fill="#451F55"/>
+<rect id="Pixel_11" opacity="0.5" x="105.5" y="131.5" width="9" height="9" fill="#451F55"/>
+<rect id="Pixel_12" opacity="0.6" x="114.5" y="131.5" width="9" height="9" fill="#451F55"/>
+<rect id="Pixel_13" opacity="0.75" x="123.5" y="131.5" width="9" height="9" fill="#451F55"/>
+<rect id="Pixel_14" opacity="0.45" x="87.5" y="140.5" width="9" height="9" fill="#451F55"/>
+<rect id="Pixel_15" x="96.5" y="140.5" width="9" height="9" fill="#451F55"/>
+<rect id="Pixel_16" opacity="0.5" x="105.5" y="140.5" width="9" height="9" fill="#451F55"/>
+<rect id="Pixel_17" opacity="0.9" x="114.5" y="140.5" width="9" height="9" fill="#451F55"/>
+<rect id="Pixel_18" opacity="0.6" x="123.5" y="140.5" width="9" height="9" fill="#451F55"/>
+<rect id="Pixel_19" opacity="0.5" x="96.5" y="149.5" width="9" height="9" fill="#451F55"/>
+<rect id="Pixel_20" opacity="0.5" x="105.5" y="149.5" width="9" height="9" fill="#451F55"/>
+<rect id="Pixel_21" opacity="0.5" x="114.5" y="149.5" width="9" height="9" fill="#451F55"/>
+<rect id="Pixel_22" x="87.5" y="113.5" width="9" height="9" fill="#451F55"/>
+<rect id="Pixel_23" opacity="0.9" x="123.5" y="113.5" width="9" height="9" fill="#451F55"/>
+<rect id="Pixel_24" opacity="0.5" x="87.5" y="149.5" width="9" height="9" fill="#451F55"/>
+<rect id="Pixel_25" opacity="0.5" x="123.5" y="149.5" width="9" height="9" fill="#451F55"/>
+</g>
+<g id="Pixelated face_2" clip-path="url(#clip3_0_1)">
+<rect id="Pixel_26" opacity="0.3" x="336.5" y="157.5" width="9" height="9" fill="#71677C"/>
+<rect id="Pixel_27" opacity="0.5" x="345.5" y="157.5" width="9" height="9" fill="#71677C"/>
+<rect id="Pixel_28" opacity="0.75" x="354.5" y="157.5" width="9" height="9" fill="#71677C"/>
+<rect id="Pixel_29" opacity="0.9" x="327.5" y="166.5" width="9" height="9" fill="#71677C"/>
+<rect id="Pixel_30" opacity="0.75" x="336.5" y="166.5" width="9" height="9" fill="#71677C"/>
+<rect id="Pixel_31" opacity="0.5" x="345.5" y="166.5" width="9" height="9" fill="#71677C"/>
+<rect id="Pixel_32" opacity="0.3" x="354.5" y="166.5" width="9" height="9" fill="#71677C"/>
+<rect id="Pixel_33" x="363.5" y="166.5" width="9" height="9" fill="#71677C"/>
+<rect id="Pixel_34" opacity="0.3" x="327.5" y="175.5" width="9" height="9" fill="#71677C"/>
+<rect id="Pixel_35" opacity="0.45" x="336.5" y="175.5" width="9" height="9" fill="#71677C"/>
+<rect id="Pixel_36" opacity="0.5" x="345.5" y="175.5" width="9" height="9" fill="#71677C"/>
+<rect id="Pixel_37" opacity="0.6" x="354.5" y="175.5" width="9" height="9" fill="#71677C"/>
+<rect id="Pixel_38" opacity="0.75" x="363.5" y="175.5" width="9" height="9" fill="#71677C"/>
+<rect id="Pixel_39" opacity="0.45" x="327.5" y="184.5" width="9" height="9" fill="#71677C"/>
+<rect id="Pixel_40" x="336.5" y="184.5" width="9" height="9" fill="#71677C"/>
+<rect id="Pixel_41" opacity="0.5" x="345.5" y="184.5" width="9" height="9" fill="#71677C"/>
+<rect id="Pixel_42" opacity="0.9" x="354.5" y="184.5" width="9" height="9" fill="#71677C"/>
+<rect id="Pixel_43" opacity="0.6" x="363.5" y="184.5" width="9" height="9" fill="#71677C"/>
+<rect id="Pixel_44" opacity="0.5" x="336.5" y="193.5" width="9" height="9" fill="#71677C"/>
+<rect id="Pixel_45" opacity="0.5" x="345.5" y="193.5" width="9" height="9" fill="#71677C"/>
+<rect id="Pixel_46" opacity="0.5" x="354.5" y="193.5" width="9" height="9" fill="#71677C"/>
+<rect id="Pixel_47" x="327.5" y="157.5" width="9" height="9" fill="#71677C"/>
+<rect id="Pixel_48" opacity="0.9" x="363.5" y="157.5" width="9" height="9" fill="#71677C"/>
+<rect id="Pixel_49" opacity="0.5" x="327.5" y="193.5" width="9" height="9" fill="#71677C"/>
+<rect id="Pixel_50" opacity="0.5" x="363.5" y="193.5" width="9" height="9" fill="#71677C"/>
+</g>
+<g id="Pixelated face_3" clip-path="url(#clip4_0_1)">
+<rect id="Pixel_51" opacity="0.3" x="582.5" y="313.5" width="9" height="9" fill="#FFFBFC"/>
+<rect id="Pixel_52" opacity="0.5" x="591.5" y="313.5" width="9" height="9" fill="#FFFBFC"/>
+<rect id="Pixel_53" opacity="0.75" x="600.5" y="313.5" width="9" height="9" fill="#FFFBFC"/>
+<rect id="Pixel_54" opacity="0.9" x="573.5" y="322.5" width="9" height="9" fill="#FFFBFC"/>
+<rect id="Pixel_55" opacity="0.75" x="582.5" y="322.5" width="9" height="9" fill="#FFFBFC"/>
+<rect id="Pixel_56" opacity="0.5" x="591.5" y="322.5" width="9" height="9" fill="#FFFBFC"/>
+<rect id="Pixel_57" opacity="0.3" x="600.5" y="322.5" width="9" height="9" fill="#FFFBFC"/>
+<rect id="Pixel_58" x="609.5" y="322.5" width="9" height="9" fill="#FFFBFC"/>
+<rect id="Pixel_59" opacity="0.3" x="573.5" y="331.5" width="9" height="9" fill="#FFFBFC"/>
+<rect id="Pixel_60" opacity="0.45" x="582.5" y="331.5" width="9" height="9" fill="#FFFBFC"/>
+<rect id="Pixel_61" opacity="0.5" x="591.5" y="331.5" width="9" height="9" fill="#FFFBFC"/>
+<rect id="Pixel_62" opacity="0.6" x="600.5" y="331.5" width="9" height="9" fill="#FFFBFC"/>
+<rect id="Pixel_63" opacity="0.75" x="609.5" y="331.5" width="9" height="9" fill="#FFFBFC"/>
+<rect id="Pixel_64" opacity="0.45" x="573.5" y="340.5" width="9" height="9" fill="#FFFBFC"/>
+<rect id="Pixel_65" x="582.5" y="340.5" width="9" height="9" fill="#FFFBFC"/>
+<rect id="Pixel_66" opacity="0.5" x="591.5" y="340.5" width="9" height="9" fill="#FFFBFC"/>
+<rect id="Pixel_67" opacity="0.9" x="600.5" y="340.5" width="9" height="9" fill="#FFFBFC"/>
+<rect id="Pixel_68" opacity="0.6" x="609.5" y="340.5" width="9" height="9" fill="#FFFBFC"/>
+<rect id="Pixel_69" opacity="0.5" x="582.5" y="349.5" width="9" height="9" fill="#FFFBFC"/>
+<rect id="Pixel_70" opacity="0.5" x="591.5" y="349.5" width="9" height="9" fill="#FFFBFC"/>
+<rect id="Pixel_71" opacity="0.5" x="600.5" y="349.5" width="9" height="9" fill="#FFFBFC"/>
+<rect id="Pixel_72" x="573.5" y="313.5" width="9" height="9" fill="#FFFBFC"/>
+<rect id="Pixel_73" opacity="0.9" x="609.5" y="313.5" width="9" height="9" fill="#FFFBFC"/>
+<rect id="Pixel_74" opacity="0.5" x="573.5" y="349.5" width="9" height="9" fill="#FFFBFC"/>
+<rect id="Pixel_75" opacity="0.5" x="609.5" y="349.5" width="9" height="9" fill="#FFFBFC"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_1">
+<rect width="640" height="440" rx="12" fill="white"/>
+</clipPath>
+<clipPath id="clip1_0_1">
+<rect width="640" height="440" fill="white"/>
+</clipPath>
+<clipPath id="clip2_0_1">
+<rect width="45" height="45" fill="white" transform="translate(87.5 113.5)"/>
+</clipPath>
+<clipPath id="clip3_0_1">
+<rect width="45" height="45" fill="white" transform="translate(327.5 157.5)"/>
+</clipPath>
+<clipPath id="clip4_0_1">
+<rect width="45" height="45" fill="white" transform="translate(573.5 313.5)"/>
+</clipPath>
+</defs>
+</svg>

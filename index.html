@@ -4,99 +4,89 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Hamzat Tazabaev | Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Third-year Computer Engineering student at the University of Agder. I build backends and computer vision models."
+    />
+    <meta name="theme-color" content="#22162B" />
+    <link rel="preload" href="assets/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="style.css" />
+    <script type="module" src="main.js"></script>
   </head>
   <body>
-    <div class="background-orb orb-one"></div>
-    <div class="background-orb orb-two"></div>
-
     <header class="hero">
-      <nav class="topbar">
-        <a href="#about" class="brand">Hamzat Ramzanovitsj Tazabaev</a>
+      <nav class="nav" aria-label="Main">
+        <span class="label">Hamzat Tazabaev</span>
         <div class="nav-links">
-          <a href="#projects">Projects</a>
-          <a href="#about">About</a>
-          <a href="#contact">Contact</a>
+          <a class="label" href="#projects">Projects</a>
+          <a class="label" href="#skills">Skills</a>
+          <a class="label" href="#background">Background</a>
+          <a class="label" href="#contact">Contact</a>
+          <div id="nav-cv" class="actions"></div>
         </div>
       </nav>
 
-      <div class="hero-text">
-        <p class="eyebrow">Software Engineering Student</p>
-        <h1>Hi, I’m Hamzat Ramzanovitsj Tazabaev.</h1>
-        <p class="intro">
-          I’m a 3rd-year software engineering student at Universitetet i Agder,
-          passionate about building practical, well-structured software. My
-          experience spans C++, C#, and Python, and I enjoy turning ideas into
-          useful digital products.
-        </p>
+      <div class="intro">
+        <div class="pitch">
+          <h1 class="display">I’m Hamzat.<br />I build backends and computer vision models.</h1>
+          <p class="lead">
+            Third-year Computer Engineering student at the University of Agder, specialising in
+            software development.
+          </p>
+          <div id="hero-actions" class="actions"></div>
+        </div>
+        <img class="hand" src="assets/hand.svg" alt="" width="480" height="620" />
       </div>
 
-      <div class="hero-card" id="about">
-        <h2>What I bring</h2>
-        <p>
-          I value clear problem solving, dependable code, and thoughtful user
-          experiences. Whether I’m writing low-level logic or building a polished
-          interface, I aim for solutions that are both efficient and easy to
-          maintain.
-        </p>
-        <div class="skill-list">
-          <span class="skill-chip">C++</span>
-          <span class="skill-chip">C#</span>
-          <span class="skill-chip">Python</span>
-          <span class="skill-chip">Software Design</span>
+      <dl class="facts">
+        <div>
+          <dt class="small">Looking for</dt>
+          <dd class="label">Summer internship or developer role, 2027</dd>
         </div>
-      </div>
+        <div>
+          <dt class="small">Location</dt>
+          <dd class="label">Anywhere in Norway</dd>
+        </div>
+        <div>
+          <dt class="small">Studying</dt>
+          <dd class="label">Bachelor in Computer Engineering, UiA</dd>
+        </div>
+        <div>
+          <dt class="small">Graduating</dt>
+          <dd class="label">Spring 2028</dd>
+        </div>
+      </dl>
     </header>
 
     <main>
-      <section class="section" id="projects">
-        <div class="section-heading">
-          <p class="eyebrow">Selected work</p>
-          <h2>Projects I’ve built</h2>
-        </div>
-
-        <div class="project-grid">
-          <a class="project-card" href="#project-one">
-            <div class="card-icon">01</div>
-            <h3>Embedded Systems</h3>
-            <p>
-              I have worked with embedded systems and microcontroller programming in C++. 
-              Through lab work and projects, I have developed a strong understanding of how software interacts directly with physical hardware, 
-              and how constraints like limited memory and processing power shape the way you write code.
-            </p>
-          </a>
-
-          <a class="project-card" href="#project-two">
-            <div class="card-icon">02</div>
-            <h3>Web/App Development</h3>
-            <p>
-              I have built full-stack web applications using ASP.NET MVC with C#, 
-              applying the MVC pattern to structure clean and maintainable codebases. 
-              Using Entity Framework, I have designed and managed relational databases through code-first modeling. 
-              These projects have given me a solid understanding of the full web development lifecycle, from database design to user-facing functionality.
-            </p>
-          </a>
-
-          <a class="project-card" href="#project-three">
-            <div class="card-icon">03</div>
-            <h3>Machine Learning</h3>
-            <p>
-              In my spare time, I have been building practical machine learning skills using Python. 
-              I have worked with real-world datasets using libraries like pandas and scikit-learn.  
-              I have also trained a custom gesture recognition model capable of classifying hand movements in real time using OpenCV and MediaPipe. 
-              
-            </p>
-          </a>
-        </div>
+      <section id="projects" class="projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading" class="heading">Projects</h2>
+        <div id="featured-projects" class="featured-projects"></div>
+        <div id="project-rows"></div>
       </section>
 
-      <section class="section details-section">
-        
+      <section id="skills" class="split" aria-labelledby="skills-heading">
+        <h2 id="skills-heading" class="heading">Skills</h2>
+        <dl id="skill-rows"></dl>
+      </section>
+
+      <section id="background" class="split" aria-labelledby="background-heading">
+        <h2 id="background-heading" class="heading">Background</h2>
+        <div id="background-rows"></div>
+      </section>
+
+      <section id="contact" class="contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading" class="display">Hiring for 2027?<br />Get in touch.</h2>
+        <p class="lead">I’m open to summer internships and developer roles anywhere in Norway.</p>
+        <div id="contact-actions" class="actions"></div>
       </section>
     </main>
 
-    <footer class="footer" id="contact">
-      <p>Hamzat Ramzanovitsj Tazabaev • Software Engineering Student • Universitetet i Agder</p>
+    <footer class="footer">
+      <div class="footer-content">
+        <p class="small"><span class="footer-name">Hamzat Tazabaev, </span>Grimstad, Norway</p>
+        <div id="social-links" class="social-links"></div>
+      </div>
     </footer>
   </body>
 </html>
