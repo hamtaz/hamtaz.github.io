@@ -1,6 +1,3 @@
-import { background, featuredProjects, links, projects, skills } from "./data.js";
-import { BackgroundRow, Button, FeaturedProject, Link, ProjectRow, SkillRow } from "./components.js";
-
 const slots = {
   "nav-cv": Button(links.cv, "outline"),
   "hero-actions":

@@ -1,14 +1,14 @@
 // Each component returns an HTML string. Values come only from data.js, so they are not escaped.
 
 // An <a> without href is HTML's placeholder link: visible, but not clickable or focusable.
-export const Link = ({ label, href }, className) =>
+const Link = ({ label, href }, className) =>
   `<a class="${className}"${href ? ` href="${href}"` : ""}>${label}</a>`;
 
-export const Button = (link, style = "solid") => Link(link, `button button-${style}`);
+const Button = (link, style = "solid") => Link(link, `button button-${style}`);
 
-export const Tag = (label) => `<li class="tag">${label}</li>`;
+const Tag = (label) => `<li class="tag">${label}</li>`;
 
-export const FeaturedProject = ({ title, context, text, stack, link, image }) => `
+const FeaturedProject = ({ title, context, text, stack, link, image }) => `
   <article class="featured">
     <picture class="featured-visual">
       ${image.mobileSrc ? `<source media="(max-width: 480px), (min-width: 900px) and (max-width: 1200px)" srcset="${image.mobileSrc}" />` : ""}
@@ -25,7 +25,7 @@ export const FeaturedProject = ({ title, context, text, stack, link, image }) =>
     </div>
   </article>`;
 
-export const ProjectRow = ({ title, context, text, stack, link }) => `
+const ProjectRow = ({ title, context, text, stack, link }) => `
   <article class="row project-row">
     <div>
       <h3 class="subtitle">${title}</h3>
@@ -38,13 +38,13 @@ export const ProjectRow = ({ title, context, text, stack, link }) => `
     </div>
   </article>`;
 
-export const SkillRow = ({ area, items }) => `
+const SkillRow = ({ area, items }) => `
   <div class="row skill-row">
     <dt class="label muted">${area}</dt>
     <dd class="subtitle">${items.join(", ")}</dd>
   </div>`;
 
-export const BackgroundRow = ({ label, title, text }) => `
+const BackgroundRow = ({ label, title, text }) => `
   <article class="row background-row">
     <p class="label muted">${label}</p>
     <div>

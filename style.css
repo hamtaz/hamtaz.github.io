@@ -70,17 +70,17 @@ a[href]:hover {
 /* Type */
 
 .display {
-  font-size: clamp(44px, 3.048vw + 32.1px, 76px);
+  font-size: clamp(44px, 3.05vw + 32.1px, 76px);
   font-weight: 700;
   line-height: calc(1em + 4px);
-  letter-spacing: -0.024em;
+  letter-spacing: -0.02em;
 }
 
 .heading {
   font-size: clamp(34px, 1.333vw + 28.8px, 48px);
   font-weight: 700;
   line-height: calc(1em + 6px);
-  letter-spacing: -0.02em;
+  letter-spacing: -0.015em;
 }
 
 .title {
@@ -217,7 +217,6 @@ a[href]:hover {
 }
 
 .hand {
-  --lift: 0; /* stays on the line below it while fading */
   width: 288px;
   margin-inline: auto;
 }
@@ -310,7 +309,7 @@ a[href]:hover {
   display: grid;
   gap: 28px;
   padding: 0 var(--gutter) 72px;
-  scroll-margin-top: 96px;
+  scroll-margin-top: 48px;
 }
 
 /* Contact and footer */
@@ -358,9 +357,9 @@ a[href]:hover {
 }
 
 @media (max-width: 480px) {
-  /* Keeps the design's line breaks: "I build backends" only just fits at 390 */
+  /* Figma wraps "I build backends" at 390; browsers fit it by under a pixel */
   .hero .display {
-    max-width: 330px;
+    max-width: 340px;
   }
 
   .contact .actions {
@@ -372,6 +371,14 @@ a[href]:hover {
 /* Desktop layout. The fr values are the design's pixel widths. */
 
 @media (min-width: 900px) {
+  .display {
+    letter-spacing: -0.025em;
+  }
+
+  .heading {
+    letter-spacing: -0.02em;
+  }
+
   .title {
     font-size: 34px;
     line-height: 40px;
@@ -471,55 +478,5 @@ a[href]:hover {
 
   .footer-name {
     display: inline;
-  }
-}
-
-/* Scroll animation: content loads in at the bottom of the screen and fades away at the top.
-   Tied to scroll position, so it runs backwards when scrolling up. */
-
-@media screen and (prefers-reduced-motion: no-preference) {
-  html {
-    scroll-behavior: smooth;
-  }
-
-  @supports (animation-timeline: view()) {
-    .heading,
-    .featured-visual,
-    .featured-text > *,
-    .row > *,
-    .contact > * {
-      animation: load-in linear backwards, fade-away linear forwards;
-      animation-timeline: view();
-      /* 120px must stay below the space under the last contact button, or it never fully loads in */
-      animation-range: entry 0% entry calc(100% + 120px), exit -64px exit 100%;
-    }
-
-    /* The hero is on screen from the start, so it only fades away */
-    .pitch > *,
-    .hand,
-    .facts > * {
-      animation: fade-away linear forwards;
-      animation-timeline: view();
-      animation-range: exit;
-    }
-
-    /* Never fade what the keyboard is on */
-    :is(.featured-text, .row, .contact, .pitch) > :is(:focus-visible, :has(:focus-visible)) {
-      animation: none;
-    }
-  }
-}
-
-@keyframes load-in {
-  from {
-    opacity: 0;
-    transform: translateY(48px);
-  }
-}
-
-@keyframes fade-away {
-  to {
-    opacity: 0;
-    transform: translateY(var(--lift, -24px));
   }
 }

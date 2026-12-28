@@ -9,9 +9,11 @@
       content="Third-year Computer Engineering student at the University of Agder. I build backends and computer vision models."
     />
     <meta name="theme-color" content="#22162B" />
-    <link rel="preload" href="assets/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="style.css" />
-    <script type="module" src="main.js"></script>
+    <!-- Plain scripts, not modules: browsers block modules when the page is opened as a file -->
+    <script defer src="data.js"></script>
+    <script defer src="components.js"></script>
+    <script defer src="main.js"></script>
   </head>
   <body>
     <header class="hero">

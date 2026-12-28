@@ -1,13 +1,13 @@
 // All page content that repeats. A link with href: null shows as plain text until you add its URL.
 
-export const links = {
+const links = {
   cv: { label: "Download CV", href: null },
   email: { label: "hamzat.tazabaev@gmail.com", href: "mailto:hamzat.tazabaev@gmail.com" },
   github: { label: "GitHub", href: "https://github.com/hamtaz" },
   linkedin: { label: "LinkedIn", href: null },
 };
 
-export const featuredProjects = [
+const featuredProjects = [
   {
     title: "Fall detection with private faces",
     context: "Group project in Machine Vision, autumn 2026",
@@ -39,7 +39,7 @@ export const featuredProjects = [
   },
 ];
 
-export const projects = [
+const projects = [
   {
     title: "Hand sign recognition",
     context: "Personal project",
@@ -63,7 +63,7 @@ export const projects = [
   },
 ];
 
-export const skills = [
+const skills = [
   { area: "Languages", items: ["Python", "C#", "C++", "SQL"] },
   { area: "Backend", items: ["ASP.NET MVC", "Entity Framework", "Flask", "SQLAlchemy"] },
   { area: "Databases", items: ["SQL Server", "PostgreSQL", "SQLite"] },
@@ -71,7 +71,7 @@ export const skills = [
   { area: "Mobile", items: ["React Native", "Expo"] },
 ];
 
-export const background = [
+const background = [
   {
     label: "Expected spring 2028",
     title: "Bachelor in Computer Engineering",
