@@ -41,15 +41,8 @@ const featuredProjects = [
 
 const projects = [
   {
-    title: "Hand sign recognition",
-    context: "Personal project",
-    text: "Recognises 12 Naruto hand signs from a webcam in real time. I collected the training data myself, about 150 images per sign.",
-    stack: ["Python", "OpenCV", "MediaPipe"],
-    link: { label: "View code", href: null },
-  },
-  {
-    title: "Database migration for a Flask app",
-    context: "Team DevOps project",
+    title: "Refactoring of a Flask application",
+    context: "Part of a DevOps project for IKT206 - DevOps",
     text: "Moved the database layer from raw SQLite queries to SQLAlchemy, with SQLite in development and PostgreSQL in staging and production. Also wrote functional and end-to-end tests.",
     stack: ["Flask", "SQLAlchemy", "PostgreSQL"],
     link: { label: "View code", href: null },
