@@ -6,48 +6,53 @@
     <title>Hamzat Tazabaev | Developer Portfolio</title>
     <meta
       name="description"
-      content="Third-year Computer Engineering student at the University of Agder. I build backends and computer vision models."
+      content="Hamzat Tazabaev, third-year Computer Engineering student at the University of Agder. Backends, data pipelines and machine learning in Python."
     />
-    <meta name="theme-color" content="#22162B" />
+    <meta name="theme-color" content="#12151F" />
     <link rel="stylesheet" href="style.css" />
     <!-- Plain scripts, not modules: browsers block modules when the page is opened as a file -->
     <script defer src="data.js"></script>
+    <script defer src="figure.js"></script>
     <script defer src="components.js"></script>
     <script defer src="main.js"></script>
   </head>
   <body>
-    <header class="hero">
-      <nav class="nav" aria-label="Main">
-        <span class="label">Hamzat Tazabaev</span>
-        <div class="nav-links">
-          <a class="label" href="#projects">Projects</a>
-          <a class="label" href="#skills">Skills</a>
-          <a class="label" href="#background">Background</a>
-          <a class="label" href="#contact">Contact</a>
-          <div id="nav-cv" class="actions"></div>
-        </div>
-      </nav>
+    <nav class="nav" aria-label="Main">
+      <a class="label" href="#top">Hamzat Tazabaev</a>
+      <div class="nav-links">
+        <a class="label" href="#projects">Projects</a>
+        <a class="label" href="#skills">Skills</a>
+        <a class="label" href="#background">Background</a>
+        <a class="label" href="#contact">Contact</a>
+      </div>
+      <div id="nav-cv" class="actions"></div>
+    </nav>
 
+    <header class="hero" data-scene="ink">
       <div class="intro">
+        <h1 class="display">Hi, I’m Hamzat. I turn data into software people can use.</h1>
         <div class="pitch">
-          <h1 class="display">I’m Hamzat.<br />I build backends and computer vision models.</h1>
           <p class="lead">
-            Third-year Computer Engineering student at the University of Agder, specialising in
-            software development.
+            I’m a third-year Computer Engineering student at the University of Agder, specialising in
+            software development. I mostly work in Python, on backends, databases and machine
+            learning, and I also know my way around C#, C++ and React Native.
+          </p>
+          <p class="lead">
+            I’ve built projects both in teams and on my own, and I care about the parts that keep
+            software running: tests, clear documentation and a setup that others can use.
           </p>
           <div id="hero-actions" class="actions"></div>
         </div>
-        <img class="hand" src="assets/hand.svg" alt="" width="480" height="620" />
       </div>
 
       <dl class="facts">
         <div>
           <dt class="small">Looking for</dt>
-          <dd class="label">Summer internship or developer role, 2027</dd>
+          <dd class="label">Summer internship or developer role, 2027. Open to any position</dd>
         </div>
         <div>
           <dt class="small">Location</dt>
-          <dd class="label">Anywhere in Norway</dd>
+          <dd class="label">Sørlandet or Oslo</dd>
         </div>
         <div>
           <dt class="small">Studying</dt>
@@ -64,22 +69,22 @@
       <section id="projects" class="projects" aria-labelledby="projects-heading">
         <h2 id="projects-heading" class="heading">Projects</h2>
         <div id="featured-projects" class="featured-projects"></div>
-        <div id="project-rows"></div>
+        <div id="project-rows" data-scene="ink"></div>
       </section>
 
-      <section id="skills" class="split" aria-labelledby="skills-heading">
+      <section id="skills" data-scene="ink" class="split" aria-labelledby="skills-heading">
         <h2 id="skills-heading" class="heading">Skills</h2>
         <dl id="skill-rows"></dl>
       </section>
 
-      <section id="background" class="split" aria-labelledby="background-heading">
+      <section id="background" data-scene="ink" class="split" aria-labelledby="background-heading">
         <h2 id="background-heading" class="heading">Background</h2>
         <div id="background-rows"></div>
       </section>
 
-      <section id="contact" class="contact" aria-labelledby="contact-heading">
+      <section id="contact" data-scene="contact" class="contact" aria-labelledby="contact-heading">
         <h2 id="contact-heading" class="display">Hiring for 2027?<br />Get in touch.</h2>
-        <p class="lead">I’m open to summer internships and developer roles anywhere in Norway.</p>
+        <p class="lead">I’m open to internships and developer roles anywhere in Sørlandet and Oslo.</p>
         <div id="contact-actions" class="actions"></div>
       </section>
     </main>
